@@ -32,7 +32,7 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Created Compact Layouts, Dynamic Forms, and Actions.
 ### Validation Rules.
 - Configured validation rules to enforce opportunity business requirements.
-### Project Scenarios:
+#### Project Scenarios:
 - Close Date cannot be in the past.
 - Competitor Field is required for Enterprise Sales Opportunities.
 - Select a Lost Reason before closing the Opportunity.
