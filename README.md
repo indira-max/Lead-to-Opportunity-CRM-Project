@@ -8,76 +8,76 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 ## 3. Salesforce Features Implemented
 ## Lead Management
 ### Lead Configuration
-Created custom Lead fields, including Product Interest, Budget, Lead Score, Product Interest and Follow-Up Date.
-Configured Compact Layouts, Dynamic Forms, Actions, and formula fields.
+- Created custom Lead fields, including Product Interest, Budget, Lead Score, Product Interest and Follow-Up Date.
+- Configured Compact Layouts, Dynamic Forms, Actions, and formula fields.
 ### Lead Automation
-Configured Lead Assignment Rules to route leads to queues based on Lead Source.
-Created a Lead Auto-Response Rule to acknowledge incoming leads.
-Created email templates for lead creation and qualification notifications.
+- Configured Lead Assignment Rules to route leads to queues based on Lead Source.
+- Created a Lead Auto-Response Rule to acknowledge incoming leads.
+- Created email templates for lead creation and qualification notifications.
 ### Lead Conversion and Data Management
-Configured Lead Conversion to convert qualified leads into Accounts, Contacts, and Opportunities.
-Implemented Lead List Views to organize and filter leads.
-Implemented a Lead Scoping Rule.
-Email Template and Automation
-Created email templates for Lead-related notifications.
-Configured email automation to send notifications using these templates.
+- Configured Lead Conversion to convert qualified leads into Accounts, Contacts, and Opportunities.
+- Implemented Lead List Views to organize and filter leads.
+- Implemented a Lead Scoping Rule.
+### Email Template and Automation
+- Created email templates for Lead-related notifications.
+- Configured email automation to send notifications using these templates.
 ### Project Scenarios
-Lead Qualified Email - Notifies the customer that their Lead has been qualified.
-Welcome Email - Sends a welcome email when a new Lead is created.
+- Lead Qualified Email - Notifies the customer that their Lead has been qualified.
+- Welcome Email - Sends a welcome email when a new Lead is created.
 ## Opportunity Management
 ### Opportunity Configuration
-Created Enterprise Sales and SMB Sales Opportunity Record Types.
-Configured Sales Processes for different sales categories.
-Implemented Enterprise Sales Path and SMB Sales Path to guide users through sales stages.
-Created Compact Layouts, Dynamic Forms, and Actions.
-Validation Rules
-Configured validation rules to enforce opportunity business requirements.
+- Created Enterprise Sales and SMB Sales Opportunity Record Types.
+- Configured Sales Processes for different sales categories.
+- Implemented Enterprise Sales Path and SMB Sales Path to guide users through sales stages.
+- Created Compact Layouts, Dynamic Forms, and Actions.
+- Validation Rules.
+- Configured validation rules to enforce opportunity business requirements.
 ### Project Scenarios:
-Close Date cannot be in the past.
-Competitor Field is required for Enterprise Sales Opportunities.
-Select a Lost Reason before closing the Opportunity.
-Enter the Next Step before moving to Negotiation.
-Amount is required before an Opportunity can be marked Closed Won.
-Opportunity Amount is required before moving to Proposal.
+- Close Date cannot be in the past.
+- Competitor Field is required for Enterprise Sales Opportunities.
+- Select a Lost Reason before closing the Opportunity.
+- Enter the Next Step before moving to Negotiation.
+- Amount is required before an Opportunity can be marked Closed Won.
+- Opportunity Amount is required before moving to Proposal.
 ### Approval Process
-Implemented a Discount Approval Process on Opportunity.
-Configured two approval steps.
-10%–20% Discount: Routed to the Sales Manager for approval.
-Above 20% Discount: Routed to the Sales Director for approval.
-Configured Final Approval Actions:
-Locked the Opportunity record after approval.
-Updated the Approval Status field.
-Configured Final Rejection Actions:
-Unlocked the Opportunity record after rejection.
-Sent an email alert notifying that the discount was rejected.
+- Implemented a Discount Approval Process on Opportunity.
+- Configured two approval steps.
+- 10%–20% Discount: Routed to the Sales Manager for approval.
+- Above 20% Discount: Routed to the Sales Director for approval.
+- Configured Final Approval Actions:
+- Locked the Opportunity record after approval.
+- Updated the Approval Status field.
+- Configured Final Rejection Actions:
+- Unlocked the Opportunity record after rejection.
+- Sent an email alert notifying that the discount was rejected.
 ### Email Template and Automation
-Created email templates for Opportunity-related notifications.
-Configured email automation to send notifications using these templates.
+- Created email templates for Opportunity-related notifications.
+- Configured email automation to send notifications using these templates.
 ### Project Scenarios:
-Opportunity Creation Email – Notifies the customer when a new Opportunity is created.
-Opportunity Closed Won Email – Notifies the customer when the Opportunity is successfully won.
-Opportunity Closed Lost Email – Notifies the customer when the Opportunity is lost.
+- Opportunity Creation Email – Notifies the customer when a new Opportunity is created.
+- Opportunity Closed Won Email – Notifies the customer when the Opportunity is successfully won.
+- Opportunity Closed Lost Email – Notifies the customer when the Opportunity is lost.
 ## Duplicate Management
-Created Matching Rules for Accounts, Leads, and Contacts.
-Configured Duplicate Rules to identify duplicate records.
-Tested duplicate record identification using matching criteria.
-Security and Access Management
+- Created Matching Rules for Accounts, Leads, and Contacts.
+- Configured Duplicate Rules to identify duplicate records.
+- Tested duplicate record identification using matching criteria.
+- Security and Access Management
 ## Users and Roles
-Created Salesforce users for the sales team.
-Created a Role Hierarchy consisting of Sales Director, Sales Manager, and Sales Representative.
-Assigned users to their respective roles.
-Configured the organizational reporting structure.(listview, rolehierarcy)
-Profiles and Field-Level Security (FLS)
-Configured a custom Profile for sales users.
-Configured Field-Level Security on the Lead object, setting the Budget and Rating fields as Visible and Read Only.
-Set appropriate field permissions to control field visibility and edit access.
-Organization-Wide Defaults (OWD)
-Configured OWD for Leads, Accounts, and Opportunities as Private to establish baseline record-level access.
-Sharing Rules
-Configured Opportunity Sharing Rules to extend record access to the appropriate group based on sharing criteria.
-Role based Record Visibility
-Configured Role Hierarchy to support record visibility between Sales Representatives, Sales Managers, and Sales Directors.
-Reviewed record access based on organizational roles and sharing settings.
+- Created Salesforce users for the sales team.
+- Created a Role Hierarchy consisting of Sales Director, Sales Manager, and Sales Representative.
+- Assigned users to their respective roles.
+- Configured the organizational reporting structure.(listview, rolehierarcy)
+- Profiles and Field-Level Security (FLS)
+- Configured a custom Profile for sales users.
+- Configured Field-Level Security on the Lead object, setting the Budget and Rating fields as Visible and Read Only.
+- Set appropriate field permissions to control field visibility and edit access.
+- Organization-Wide Defaults (OWD)
+- Configured OWD for Leads, Accounts, and Opportunities as Private to establish baseline record-level access.
+## Sharing Rules
+- Configured Opportunity Sharing Rules to extend record access to the appropriate group based on sharing criteria.
+- Role based Record Visibility
+- Configured Role Hierarchy to support record visibility between Sales Representatives, Sales Managers, and Sales Directors.
+- Reviewed record access based on organizational roles and sharing settings.
 
 
 
