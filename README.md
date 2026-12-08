@@ -21,7 +21,7 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 ### Email Template and Automation
 - Created email templates for Lead-related notifications.
 - Configured email automation to send notifications using these templates.
-### Project Scenarios
+#### Project Scenarios
 - Lead Qualified Email - Notifies the customer that their Lead has been qualified.
 - Welcome Email - Sends a welcome email when a new Lead is created.
 ## Opportunity Management
