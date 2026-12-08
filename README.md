@@ -30,7 +30,7 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Configured Sales Processes for different sales categories.
 - Implemented Enterprise Sales Path and SMB Sales Path to guide users through sales stages.
 - Created Compact Layouts, Dynamic Forms, and Actions.
-- Validation Rules.
+### Validation Rules.
 - Configured validation rules to enforce opportunity business requirements.
 ### Project Scenarios:
 - Close Date cannot be in the past.
