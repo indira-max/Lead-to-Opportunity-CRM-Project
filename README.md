@@ -61,19 +61,19 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Created Matching Rules for Accounts, Leads, and Contacts.
 - Configured Duplicate Rules to identify duplicate records.
 - Tested duplicate record identification using matching criteria.
-- Security and Access Management
-## Users and Roles
+## Security and Access Management
+### Users and Roles
 - Created Salesforce users for the sales team.
 - Created a Role Hierarchy consisting of Sales Director, Sales Manager, and Sales Representative.
 - Assigned users to their respective roles.
 - Configured the organizational reporting structure.(listview, rolehierarcy)
-- Profiles and Field-Level Security (FLS)
+### Profiles and Field-Level Security (FLS)
 - Configured a custom Profile for sales users.
 - Configured Field-Level Security on the Lead object, setting the Budget and Rating fields as Visible and Read Only.
 - Set appropriate field permissions to control field visibility and edit access.
 - Organization-Wide Defaults (OWD)
 - Configured OWD for Leads, Accounts, and Opportunities as Private to establish baseline record-level access.
-## Sharing Rules
+### Sharing Rules
 - Configured Opportunity Sharing Rules to extend record access to the appropriate group based on sharing criteria.
 - Role based Record Visibility
 - Configured Role Hierarchy to support record visibility between Sales Representatives, Sales Managers, and Sales Directors.
