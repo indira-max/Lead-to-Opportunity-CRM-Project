@@ -70,12 +70,12 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 ### Profiles and Field-Level Security (FLS)
 - Configured a custom Profile for sales users.
 - Configured Field-Level Security on the Lead object, setting the Budget and Rating fields as Visible and Read Only.
-- Set appropriate field permissions to control field visibility and edit access.
-- Organization-Wide Defaults (OWD)
+- Configured field permissions to control field visibility and edit access.
+### Organization-Wide Defaults (OWD)
 - Configured OWD for Leads, Accounts, and Opportunities as Private to establish baseline record-level access.
 ### Sharing Rules
 - Configured Opportunity Sharing Rules to extend record access to the appropriate group based on sharing criteria.
-- Role based Record Visibility
+### Role based Record Visibility
 - Configured Role Hierarchy to support record visibility between Sales Representatives, Sales Managers, and Sales Directors.
 - Reviewed record access based on organizational roles and sharing settings.
 
