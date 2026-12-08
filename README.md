@@ -8,7 +8,7 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 ## 3. Salesforce Features Implemented
 ## Lead Management
 ### Lead Configuration
-- Created custom Lead fields, including Product Interest, Budget, Lead Score, Product Interest and Follow-Up Date.
+- Created custom Lead fields, including Product Interest, Budget, Lead Score and Follow-Up Date.
 - Configured Compact Layouts, Dynamic Forms, Actions, and formula fields.
 ### Lead Automation
 - Configured Lead Assignment Rules to route leads to queues based on Lead Source.
