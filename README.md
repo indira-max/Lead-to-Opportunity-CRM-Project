@@ -69,7 +69,7 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Created Salesforce users for the sales team.
 - Created a Role Hierarchy consisting of Sales Director, Sales Manager, and Sales Representative.
 - Assigned users to their respective roles.
-- Configured the organizational reporting structure.(listview, rolehierarcy)
+- Configured the organizational reporting structure.
 ### Profiles and Field-Level Security (FLS)
 - Configured a custom Profile for sales users.
 - Configured Field-Level Security on the Lead object, setting the Budget and Rating fields as Visible and Read Only.
@@ -79,9 +79,19 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 ### Sharing Rules
 - Configured Opportunity Sharing Rules to extend record access to the appropriate group based on sharing criteria.
 ### Role based Record Visibility
-- Configured Role Hierarchy to support record visibility between Sales Representatives, Sales Managers, and Sales Directors.
+- Configured Role Hierarchy to support record visibility between Sales Representatives, Sales Managers and Sales Directors.
 - Reviewed record access based on organizational roles and sharing settings.
-
+### Reports and Analytics
+- Created Salesforce reports to analyse lead conversion, lead sources, opportunity pipeline, sales performance and discount approvals.
+### Reports Created
+- Discount Approval Queue – Displays opportunities requiring discount approval review.
+- Lead Conversion Report – Analyses lead conversion results.
+- Lead Source Analysis – Evaluates leads generated from different sources.
+- Opportunities Closing This Month – Tracks opportunities with upcoming close dates.
+- Opportunity Aging Report – Identifies opportunities that have remained open over time.
+- Opportunity Pipeline by Stage – Provides visibility into opportunities across sales stages.
+- Sales Performance by Opportunity Owner – Analyses opportunity performance by owner.
+- Won vs Lost Analysis – Compares successfully closed and lost opportunities.
 
 
 
