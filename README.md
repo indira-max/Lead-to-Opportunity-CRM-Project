@@ -10,6 +10,9 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 ### Lead Configuration
 - Created custom Lead fields, including Product Interest, Budget, Lead Score and Follow-Up Date.
 - Configured Compact Layouts, Dynamic Forms, Actions, and formula fields.
+### Web-to-Lead Integration
+- Enabled Web-to-Lead and created a customized external HTML form integrated with Salesforce to capture prospective customer enquiries as Lead records.
+- Tested the form submission and verified successful Lead creation in Salesforce.
 ### Lead Automation
 - Configured Lead Assignment Rules to route leads to queues based on Lead Source.
 - Created a Lead Auto-Response Rule to acknowledge incoming leads.
