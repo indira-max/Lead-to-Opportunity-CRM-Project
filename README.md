@@ -94,7 +94,7 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Won vs Lost Analysis – Compares successfully closed and lost opportunities.
 #### Dashboards and Analytics
 - Created a Salesforce dashboard to provide a consolidated view of lead generation, lead conversion, opportunity pipeline, sales performance and discount approvals.
-- Lead-to-Opportunity Sales Performance Dashboard
+### Lead-to-Opportunity Sales Performance Dashboard
 ### The dashboard includes visual components based on the following reports
 - Lead Source Analysis
 - Lead Conversion Report
