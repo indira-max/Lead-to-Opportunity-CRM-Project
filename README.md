@@ -92,6 +92,18 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Opportunity Pipeline by Stage – Provides visibility into opportunities across sales stages.
 - Sales Performance by Opportunity Owner – Analyses opportunity performance by owner.
 - Won vs Lost Analysis – Compares successfully closed and lost opportunities.
+#### Dashboards and Analytics
+- Created a Salesforce dashboard to provide a consolidated view of lead generation, lead conversion, opportunity pipeline, sales performance and discount approvals.
+- Lead-to-Opportunity Sales Performance Dashboard
+### The dashboard includes visual components based on the following reports:
+- Lead Source Analysis
+- Lead Conversion Report
+- Sales Performance by Opportunity Owner
+- Opportunities Closing This Month
+- Opportunity Aging Report
+- Won vs Lost Analysis
+- Opportunity Pipeline by Stage
+- Discount Approval Queue
 
 
 
