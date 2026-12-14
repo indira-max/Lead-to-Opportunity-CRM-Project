@@ -95,7 +95,7 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 #### Dashboards and Analytics
 - Created a Salesforce dashboard to provide a consolidated view of lead generation, lead conversion, opportunity pipeline, sales performance and discount approvals.
 ### Lead-to-Opportunity Sales Performance Dashboard
-### The dashboard includes visual components based on the following reports
+#### Dashboard Components
 - Lead Source Analysis
 - Lead Conversion Report
 - Sales Performance by Opportunity Owner
