@@ -23,7 +23,13 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Configured Lead Conversion to convert qualified leads into Accounts, Contacts, and Opportunities.
 - Implemented Lead List Views to organize and filter leads.
 - Implemented a Lead Scoping Rule.
-## Opportunity Management
+### Lead Validation Rules
+- Configured validation rules to enforce data quality and ensure required information is captured during Lead creation and updates.
+### Validation Scenarios
+- Budget Required for Hot Leads: Requires a Budget value for Hot-rated Leads.
+- Follow-Up Date Required: Requires a Follow-Up Date for Leads with Working status.
+- Phone Required: Ensures a Phone number is provided when creating or updating a Lead.
+### Opportunity Management
 ### Opportunity Configuration
 - Created Enterprise Sales and SMB Sales Opportunity Record Types.
 - Configured Sales Processes for different sales categories.
