@@ -80,6 +80,13 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Configured OWD for Leads, Accounts, and Opportunities as Private to establish baseline record-level access.
 ### Sharing Rules
 - Configured Opportunity Sharing Rules to extend record access to the appropriate group based on sharing criteria.
+### Flow Automation
+- Implemented Salesforce Record-Triggered Flows to automate Lead and Opportunity processes:
+  - Lead Auto-Qualification Flow – Automatically qualifies leads based on configured lead score and status criteria.
+  - Lead Follow-Up Automation Flow – Automates lead follow-up activities based on configured conditions.
+  - Inactive Opportunity Reminder Flow – Identifies inactive opportunities and sends reminder notifications.
+  - Opportunity Stage Automation Flow – Automates actions based on Opportunity stage changes.
+  - Opportunity Closed-Won Flow – Automates actions when an Opportunity is marked Closed Won.
 ### Reports and Analytics
 - Created Salesforce reports to analyse lead conversion, lead sources, opportunity pipeline, sales performance and discount approvals.
 ### Reports Created
