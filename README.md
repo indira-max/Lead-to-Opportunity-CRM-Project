@@ -13,20 +13,16 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 ### Web-to-Lead Integration
 - Enabled Web-to-Lead and created a customized external HTML form integrated with Salesforce to capture prospective customer enquiries as Lead records.
 - Tested the form submission and verified successful Lead creation in Salesforce.
-### Lead Automation
+### Lead Automation and Email Notifications
 - Configured Lead Assignment Rules to route leads to queues based on Lead Source.
 - Created a Lead Auto-Response Rule to acknowledge incoming leads.
 - Created email templates for lead creation and qualification notifications.
+  - Welcome Email: Sends a welcome email when a new Lead is created.
+  - Lead Qualified Email: Notifies the customer when their Lead is qualified.
 ### Lead Conversion and Data Management
 - Configured Lead Conversion to convert qualified leads into Accounts, Contacts, and Opportunities.
 - Implemented Lead List Views to organize and filter leads.
 - Implemented a Lead Scoping Rule.
-### Email Template and Automation
-- Created email templates for Lead-related notifications.
-- Configured email automation to send notifications using these templates.
-### Project Scenarios
-- Lead Qualified Email - Notifies the customer that their Lead has been qualified.
-- Welcome Email - Sends a welcome email when a new Lead is created.
 ## Opportunity Management
 ### Opportunity Configuration
 - Created Enterprise Sales and SMB Sales Opportunity Record Types.
@@ -66,10 +62,10 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Tested duplicate record identification using matching criteria.
 ## Security and Access Management
 ### Users and Roles
-- Created Salesforce users for the sales team.
+- Created Salesforce users and assigned them appropriate roles.
 - Created a Role Hierarchy consisting of Sales Director, Sales Manager, and Sales Representative.
 - Assigned users to their respective roles.
-- Configured the organizational reporting structure.
+- Established the organizational reporting structure.
 ### Profiles and Field-Level Security (FLS)
 - Configured a custom Profile for sales users.
 - Configured Field-Level Security on the Lead object, setting the Budget and Rating fields as Visible and Read Only.
@@ -78,9 +74,6 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Configured OWD for Leads, Accounts, and Opportunities as Private to establish baseline record-level access.
 ### Sharing Rules
 - Configured Opportunity Sharing Rules to extend record access to the appropriate group based on sharing criteria.
-### Role based Record Visibility
-- Configured Role Hierarchy to support record visibility between Sales Representatives, Sales Managers and Sales Directors.
-- Reviewed record access based on organizational roles and sharing settings.
 ### Reports and Analytics
 - Created Salesforce reports to analyse lead conversion, lead sources, opportunity pipeline, sales performance and discount approvals.
 ### Reports Created
