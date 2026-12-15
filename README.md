@@ -25,7 +25,7 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Implemented a Lead Scoping Rule.
 ### Lead Validation Rules
 - Configured validation rules to enforce data quality and ensure required information is captured during Lead creation and updates.
-**Validation Scenarios:**
+#### Validation Scenarios
 - Budget Required for Hot Leads: Requires a Budget value for Hot-rated Leads.
 - Follow-Up Date Required: Requires a Follow-Up Date for Leads with Working status.
 - Phone Required: Ensures a Phone number is provided when creating or updating a Lead.
@@ -37,7 +37,7 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 - Created Compact Layouts, Dynamic Forms, and Actions.
 ### Opportunity Validation Rules
 - Configured validation rules to enforce opportunity business requirements.
-**Validation Scenarios:**
+#### Validation Scenarios
 - Close Date cannot be in the past.
 - Competitor Field is required for Enterprise Sales Opportunities.
 - Select a Lost Reason before closing the Opportunity.
@@ -47,8 +47,8 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 ### Approval Process
 - Implemented a Discount Approval Process on Opportunity.
 - Configured two approval steps.
-- 10%–20% Discount: Routed to the Sales Manager for approval.
-- Above 20% Discount: Routed to the Sales Director for approval.
+-- 10%–20% Discount: Routed to the Sales Manager for approval.
+-- Above 20% Discount: Routed to the Sales Director for approval.
 - Configured Final Approval Actions:
 - Locked the Opportunity record after approval.
 - Updated the Approval Status field.
