@@ -47,14 +47,14 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 ### Approval Process
 - Implemented a Discount Approval Process on Opportunity.
 - Configured two approval steps.
--- 10%–20% Discount: Routed to the Sales Manager for approval.
--- Above 20% Discount: Routed to the Sales Director for approval.
+   - 10%–20% Discount: Routed to the Sales Manager for approval.
+   - Above 20% Discount: Routed to the Sales Director for approval.
 - Configured Final Approval Actions:
-- Locked the Opportunity record after approval.
-- Updated the Approval Status field.
+  - Locked the Opportunity record after approval.
+  - Updated the Approval Status field.
 - Configured Final Rejection Actions:
-- Unlocked the Opportunity record after rejection.
-- Sent an email alert notifying that the discount was rejected.
+  - Unlocked the Opportunity record after rejection.
+  - Sent an email alert notifying that the discount was rejected.
 ### Email Template and Automation
 - Created email templates for Opportunity-related notifications.
 - Configured email automation to send notifications using these templates.
