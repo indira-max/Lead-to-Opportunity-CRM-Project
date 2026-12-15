@@ -58,7 +58,7 @@ The application was developed and tested in a Salesforce Trailhead Playground us
 ### Email Template and Automation
 - Created email templates for Opportunity-related notifications.
 - Configured email automation to send notifications using these templates.
-### Project Scenarios:
+### Email Notifications Configured
 - Opportunity Creation Email – Notifies the customer when a new Opportunity is created.
 - Opportunity Closed Won Email – Notifies the customer when the Opportunity is successfully won.
 - Opportunity Closed Lost Email – Notifies the customer when the Opportunity is lost.
